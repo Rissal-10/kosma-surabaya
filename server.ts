@@ -18,21 +18,21 @@ import {
   moderatePlace,
   resolveReport,
   upsertPlaceReview,
-} from './src/db/places.ts';
+} from './src/db/places';
 import {
   optionalAuth,
   requireAdmin,
   requireAuth,
   type AuthRequest,
-} from './src/middleware/auth.ts';
+} from './src/middleware/auth';
 import {
   buildGoogleMapsDirectionsUrl,
   estimateTravelMinutes,
   haversineMeters,
   isSafePhotoUrl,
   sanitizeWhatsAppNumber,
-} from './src/utils/geo.ts';
-import type { RouteResult } from './src/types/kosmakan.ts';
+} from './src/utils/geo';
+import type { RouteResult } from './src/types/kosmakan';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);

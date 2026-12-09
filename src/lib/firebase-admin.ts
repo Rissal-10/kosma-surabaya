@@ -1,9 +1,13 @@
 import { initializeApp, getApps, cert } from 'firebase-admin/app';
 import { getAuth } from 'firebase-admin/auth';
-import defaultConfig from '../../firebase-applet-config.json';
+
+const DEFAULT_PROJECT_ID = 'extended-anagram-pbpf3';
 
 if (!getApps().length) {
-  const projectId = process.env.FIREBASE_PROJECT_ID || defaultConfig.projectId;
+  const projectId =
+    process.env.FIREBASE_PROJECT_ID ||
+    process.env.VITE_FIREBASE_PROJECT_ID ||
+    DEFAULT_PROJECT_ID;
   const clientEmail = process.env.FIREBASE_CLIENT_EMAIL;
   const privateKey = process.env.FIREBASE_PRIVATE_KEY?.replace(/\\n/g, '\n');
 
