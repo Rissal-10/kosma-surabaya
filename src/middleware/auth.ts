@@ -1,7 +1,7 @@
 import type { Request, Response, NextFunction } from 'express';
 import type { DecodedIdToken } from 'firebase-admin/auth';
-import { adminAuth } from '../lib/firebase-admin';
-import { getOrCreateUser } from '../db/users';
+import { adminAuth } from '../lib/firebase-admin.js';
+import { getOrCreateUser } from '../db/users.js';
 
 export interface AppUser {
   id: number;

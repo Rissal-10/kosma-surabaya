@@ -1,5 +1,5 @@
 import { and, desc, eq, gte, inArray, sql } from 'drizzle-orm';
-import { db } from './index';
+import { db } from './index.js';
 import {
   campuses,
   editSuggestions,
@@ -9,7 +9,7 @@ import {
   places,
   reports,
   reviews,
-} from './schema';
+} from './schema.js';
 import type {
   AdminEditSuggestionItem,
   AdminQueueResponse,
@@ -21,7 +21,7 @@ import type {
   PlaceStatus,
   PlaceSummary,
   PlaceType,
-} from '../types/kosmakan';
+} from '../types/kosmakan.js';
 
 export async function listCampuses(): Promise<Campus[]> {
   try {

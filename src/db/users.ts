@@ -1,6 +1,6 @@
 import { eq } from 'drizzle-orm';
-import { db } from './index';
-import { users } from './schema';
+import { db } from './index.js';
+import { users } from './schema.js';
 
 export const ADMIN_EMAILS = new Set([
   'muhrizaldhanidarmawan@gmail.com',
